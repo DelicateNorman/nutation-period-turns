@@ -1,0 +1,9 @@
+h 0 1000*T strictly between 3308 3309
+h 1 1000*T strictly between 4545 4546
+h 2 1000*T strictly between 3437 3438
+h 3 1000*T strictly between 3863 3864
+h 4 1000*T strictly between 2730 2731
+rejected {'A': 200} bracket
+rejected {'steps': 8} period bracket
+rejected {'iterations': 1} period bracket
+rejected {'omit_return': True} period bracket

@@ -1,0 +1,6 @@
+cubic change and both period rows verified
+scalar comparison, leading coefficient and limiting sextic verified
+ordinary top slope identity verified
+Sturm signs at -infinity [1, -1, 1, -1, -1, 1, -1]
+Sturm signs at +infinity [1, 1, 1, 1, -1, -1, -1]
+simple real roots of example sextic 4

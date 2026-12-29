@@ -1,0 +1,8 @@
+triples 343
+stationary period upper bound 0 triples 157
+stationary period upper bound 1 triples 137
+stationary period upper bound 2 triples 18
+stationary period upper bound 3 triples 31
+rejected Fraction(0, 1)
+rejected Fraction(-1, 1)
+rejected 0.02
